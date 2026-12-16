@@ -1,0 +1,23 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+/backend/TestKeycloak.java
+
+# Backend
+target/
+*.log
+
+# Frontend
+node_modules/
+dist/
+build/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db

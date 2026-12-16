@@ -174,6 +174,7 @@ npm run build
 ```
 
 The skill-service context test connects to PostgreSQL, so start and configure the database before running it.
+Skill-service tests set the forked JVM timezone to UTC so Java does not send an unsupported host alias such as `Asia/Calcutta` during PostgreSQL connection startup.
 
 ## Important security and deployment notes
 
